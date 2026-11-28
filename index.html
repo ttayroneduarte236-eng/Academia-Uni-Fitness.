@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Uni Fitness – Musculação e Ginástica</title>
+<meta name="description" content="Uni Fitness: academia de musculação e ginástica em Cascavel com salão amplo, máquinas, pesos livres e cardio. Chame no WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💪%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#08171C;--ink2:#0F2A31;--mint:#6DC6A6;--lime:#B4F000;--paper:#EEF6F1;--txt:#EAF3F0;--mut:#A3BBB5;--head:'Barlow Condensed','Arial Narrow',Impact,sans-serif;--body:Barlow,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--logo:url(img/logo-1.png);--hero:url(img/foto-2.jpg)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--ink);color:var(--txt);font:400 17px/1.6 var(--body)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:30}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.logo{display:block;background:var(--logo) center/contain no-repeat;aspect-ratio:1.62}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(8,23,28,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(109,198,166,.25)}
+nav .wrap{display:flex;align-items:center;gap:28px;height:68px}
+nav .logo{height:54px}
+nav ul{display:flex;gap:26px;list-style:none;margin:0 auto 0 20px;padding:0;font-weight:500}
+nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--mint)}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;background:var(--lime);color:#0A1A06;font-weight:600;text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{background:#CCFF3D;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+nav .btn{padding:10px 20px;border:2px solid var(--lime)}
+.hero{position:relative;min-height:calc(100svh - 68px);display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(90deg,rgba(8,23,28,.95) 0%,rgba(8,23,28,.72) 45%,rgba(8,23,28,.15) 100%),var(--hero) center/cover}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:70px 0}
+h1,h2{font-family:var(--head);font-style:italic;font-weight:800;line-height:1.02;margin:0}
+h1{font-size:clamp(2.7rem,6.4vw,5.2rem);max-width:12ch}
+h1 span{display:block;color:var(--lime)}
+.hero p{font-size:1.2rem;max-width:34ch;color:#DCEAE6;margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero .logo{width:min(380px,100%);justify-self:end;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))}
+.bar{background:var(--lime);color:#0A1A00;font-weight:600}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:6px 0;padding:14px 0}
+.bar span{padding-right:26px;margin-right:26px;border-right:2px solid rgba(6,32,26,.35)}.bar span:last-child{border:0;margin:0;padding:0}
+section{padding:92px 0}
+h2{font-size:clamp(2.1rem,4.4vw,3.4rem);max-width:18ch}
+.lead{color:var(--mut);max-width:52ch;margin:16px 0 40px}
+.mos{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:210px;gap:10px}
+.ph{position:relative;padding:0;border:0;overflow:hidden;border-radius:8px;cursor:zoom-in;background:var(--ink2)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.ph:hover img{transform:scale(1.04)}
+.ph span{position:absolute;inset:auto 0 0;padding:34px 14px 11px;background:linear-gradient(transparent,rgba(5,15,18,.9));font:600 15px var(--body);color:#fff;text-align:left}
+.mos .p1{grid-column:1/5;grid-row:1/3}.mos .p2{grid-column:5/7}.mos .p3{grid-column:5/7}
+.mos .p4{grid-column:1/4;grid-row:3/5}.mos .p5{grid-column:4/7;grid-row:3/5}
+.mos .p6{grid-column:1/3}.mos .p7{grid-column:3/5}.mos .p8{grid-column:5/7}
+.why{background:var(--ink2)}
+.why .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:44px}
+.why h3{font:italic 700 1.7rem/1.1 var(--head);margin:0 0 10px;color:var(--lime);padding-left:16px;border-left:4px solid var(--lime)}
+.why p{margin:0;color:var(--mut)}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.visit{background:var(--ink2)}
+.visit img{width:100%;aspect-ratio:1/1.05;object-fit:cover;border-radius:10px;display:block}
+dl{margin:28px 0;display:grid;gap:0}
+dl div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+dt{color:var(--mut)}dd{margin:0;font-weight:600;color:#fff;text-align:right}
+.links{display:grid;gap:12px;margin-top:8px}
+.links a{color:var(--lime);font-weight:500}
+.plans{background:var(--ink);color:#fff}
+.plans .lead{color:var(--mut);margin-bottom:0}
+.plans ul{list-style:none;margin:36px 0 0;padding:0;border-top:3px solid var(--lime)}
+.plan{display:grid;grid-template-columns:210px 1fr auto;align-items:center;gap:24px;padding:22px 18px;border-bottom:1px solid rgba(255,255,255,.14)}
+.plan h3{font:italic 800 2.3rem/1 var(--head);margin:0}
+.pr{margin:0;font:italic 800 2.7rem/1 var(--head);color:var(--lime)}
+.pr small{display:block;font:500 1rem/1.4 var(--body);color:#D5E6E1;margin-top:6px}
+.plan.feat{background:var(--lime);color:#0A1A00}.plan.feat h3,.plan.feat .pr{color:#0A1A00}.plan.feat small{color:#2C4A00}
+.plan.best{background:var(--mint);color:#06201A}.plan.best h3,.plan.best .pr{color:#06201A}.plan.best small{color:#1B4A3B}
+.plans .btn{background:var(--lime);color:#0A1A00}.plans .btn:hover{background:#CCFF3D}
+.plan.feat .btn,.plan.best .btn{background:#08171C;color:#fff}.plan.feat .btn:hover,.plan.best .btn:hover{background:#0F2A31}
+@media(max-width:860px){.plan{grid-template-columns:1fr;gap:10px}.plans .btn{justify-self:start}}
+.vid{background:radial-gradient(circle at 78% 45%,rgba(180,240,0,.2),transparent 55%),var(--ink)}
+.vid .wrap{display:grid;grid-template-columns:1fr auto;gap:64px;align-items:center}
+.vid h2{max-width:13ch}
+.vid .lead{margin-bottom:30px}
+.vf{width:min(340px,100%);aspect-ratio:9/16;border:3px solid var(--lime);border-radius:24px;overflow:hidden;background:#000;box-shadow:0 0 0 9px rgba(180,240,0,.14),0 30px 70px rgba(0,0,0,.55)}
+.vf video{width:100%;height:100%;display:block;object-fit:cover}
+@media(max-width:860px){.vid .wrap{grid-template-columns:1fr;gap:36px}.vf{justify-self:center}}
+.final{background:var(--lime);color:#0A1A00;text-align:center}
+.final h2{margin:0 auto 26px;max-width:16ch}
+.final .btn{background:#08171C;color:#fff}.final .btn:hover{background:#0F2A31}
+footer{padding:36px 0;color:var(--mut);font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+footer .logo{height:56px}
+dialog{border:0;padding:0;background:transparent;max-width:min(1100px,94vw)}
+dialog::backdrop{background:rgba(3,10,12,.92)}
+dialog img{max-width:100%;max-height:88vh;border-radius:8px;display:block}
+@media(max-width:860px){
+nav ul{display:none}nav .wrap{gap:10px}nav .btn{padding:8px 14px;font-size:.95rem}nav .pl{margin-left:auto}
+.hero .wrap,.visit .wrap{grid-template-columns:1fr}
+.hero .logo{justify-self:start;width:200px;order:-1}
+.hero{background:linear-gradient(0deg,rgba(8,23,28,.95) 15%,rgba(8,23,28,.5) 100%),var(--hero) 60% center/cover}
+.why .cols{grid-template-columns:1fr;gap:30px}
+section{padding:64px 0}
+.mos{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+.mos .ph{grid-column:auto;grid-row:auto}.mos .p1,.mos .p5{grid-column:1/3}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#topo" role="img" aria-label="Uni Fitness – Musculação e Ginástica"></a>
+<ul><li><a href="#video">Vídeo</a></li><li><a href="#estrutura">Estrutura</a></li><li><a href="#diferenciais">Diferenciais</a></li><li><a href="#planos">Planos</a></li><li><a href="#contato">Horários e contato</a></li></ul>
+<a class="btn pl" href="#planos">Ver planos</a>
+<a class="btn ghost" href="https://wa.me/5545999960055">WhatsApp</a>
+</div></nav>
+
+<header class="hero" id="topo"><div class="wrap">
+<div>
+<h1>Musculação e ginástica <span>com estrutura completa</span></h1>
+<p>Máquinas, pesos livres, cardio e um salão amplo para você treinar com conforto, no seu ritmo.</p>
+<div class="cta"><a class="btn" href="https://wa.me/5545999960055">Chamar no WhatsApp</a><a class="btn ghost" href="#estrutura">Ver a academia</a></div>
+</div>
+<div class="logo" role="img" aria-label="Logo Uni Fitness"></div>
+</div></header>
+<div class="bar"><div class="wrap"><span>Segunda a sexta: 6h às 22h</span><span>Sábado: 14h às 18h</span></div></div>
+
+<section class="vid" id="video"><div class="wrap">
+<div>
+<h2>Conheça a Uni Fitness em vídeo</h2>
+<p class="lead">Veja a fachada e a estrutura da academia antes de fazer a sua visita.</p>
+<div class="cta"><a class="btn" href="#planos">Ver planos</a><a class="btn ghost" href="https://wa.me/5545999960055">Chamar no WhatsApp</a></div>
+</div>
+<div class="vf"><video controls playsinline preload="metadata" poster="img/foto-3.jpg" src="video/uni-fitness.mp4"></video></div>
+</div></section>
+
+<section id="estrutura"><div class="wrap">
+<h2>Conheça o salão por dentro</h2>
+<p class="lead">Equipamentos de musculação, área de cardio e espaço de sobra para treinar. Toque em uma foto para ampliar.</p>
+<div class="mos">
+<button class="ph p1"><img src="img/foto-4.jpg" alt="Halteres em racks e bancos ajustáveis diante da parede verde com a logo" loading="lazy"><span>Halteres e bancos ajustáveis</span></button>
+<button class="ph p2"><img src="img/foto-5.jpg" alt="Simulador de escada Stark Strong" loading="lazy"><span>Simulador de escada</span></button>
+<button class="ph p3"><img src="img/foto-6.jpg" alt="Esteiras e bikes de spinning" loading="lazy"><span>Esteiras e bikes</span></button>
+<button class="ph p4"><img src="img/foto-7.jpg" alt="Supino e máquinas de carga no salão" loading="lazy"><span>Supino e máquinas de carga</span></button>
+<button class="ph p5"><img src="img/foto-8.jpg" alt="Leg press, cadeiras e estações de musculação" loading="lazy"><span>Leg press e cadeiras</span></button>
+<button class="ph p6"><img src="img/foto-9.jpg" alt="Barras com anilhas e racks de halteres" loading="lazy"><span>Barras e anilhas</span></button>
+<button class="ph p7"><img src="img/foto-10.jpg" alt="Puxador alto e estações de polia" loading="lazy"><span>Puxador alto e polias</span></button>
+<button class="ph p8"><img src="img/foto-11.jpg" alt="Salão de musculação com máquinas e parede verde" loading="lazy"><span>Salão de musculação</span></button>
+</div></div></section>
+
+<section class="why" id="diferenciais"><div class="wrap">
+<h2>Tudo para treinar do seu jeito</h2>
+<div class="cols">
+<div><h3>Musculação completa</h3><p>Máquinas, polias, bancos e pesos livres para trabalhar todos os grupos musculares.</p></div>
+<div><h3>Cardio e condicionamento</h3><p>Esteiras, bikes de spinning e simulador de escada para queimar energia e ganhar fôlego.</p></div>
+<div><h3>Horário amplo</h3><p>Aberta de segunda a sexta, das 6h às 22h, e aos sábados à tarde. Treine antes ou depois do trabalho.</p></div>
+</div></div></section>
+
+<section class="plans" id="planos"><div class="wrap">
+<h2>Planos de musculação</h2>
+<p class="lead">Escolha o período que cabe no seu bolso. Quanto maior o plano, menor o valor por mês.</p>
+<ul>
+<li class="plan"><h3>Recorrente</h3><p class="pr">R$ 99,90<small>no crédito recorrente</small></p><a class="btn" href="https://wa.me/5545999960055?text=Quero%20o%20plano%20Recorrente">Quero este plano</a></li>
+<li class="plan"><h3>Mensal</h3><p class="pr">R$ 130,00<small>valor mensal</small></p><a class="btn" href="https://wa.me/5545999960055?text=Quero%20o%20plano%20Mensal">Quero este plano</a></li>
+<li class="plan"><h3>Trimestral</h3><p class="pr">R$ 300,00<small>ou 3x de R$ 100,00 no cartão</small></p><a class="btn" href="https://wa.me/5545999960055?text=Quero%20o%20plano%20Trimestral">Quero este plano</a></li>
+<li class="plan"><h3>Semestral</h3><p class="pr">R$ 540,00<small>ou 6x de R$ 90,00 no cartão</small></p><a class="btn" href="https://wa.me/5545999960055?text=Quero%20o%20plano%20Semestral">Quero este plano</a></li>
+<li class="plan"><h3>Anual</h3><p class="pr">R$ 900,00<small>ou 12x de R$ 80,00 no cartão</small></p><a class="btn" href="https://wa.me/5545999960055?text=Quero%20o%20plano%20Anual">Quero este plano</a></li>
+</ul></div></section>
+
+<section class="visit" id="contato"><div class="wrap">
+<img src="img/foto-12.jpg" alt="Fachada da Uni Fitness com a estátua do Hulk na entrada" loading="lazy">
+<div>
+<h2>Venha conhecer a Uni Fitness</h2>
+<p style="margin:18px 0 0;font-size:1.15rem;color:#fff">R. Universitária, 1462 – Universitário<br>Cascavel – PR, 85819-110</p>
+<p style="margin:14px 0 0"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=R.+Universit%C3%A1ria+1462+Universit%C3%A1rio+Cascavel+PR">Ver no mapa</a></p>
+<dl><div><dt>Segunda a sexta</dt><dd>6h às 22h</dd></div><div><dt>Sábado</dt><dd>14h às 18h</dd></div></dl>
+<p style="margin:0 0 22px"><a class="btn" href="https://wa.me/5545999960055">Chamar no WhatsApp</a></p>
+<div class="links">
+<a href="https://wa.me/5545999960055">WhatsApp: (45) 99996-0055</a>
+<a href="https://wa.me/554533068478">WhatsApp: (45) 3306-8478</a>
+<a href="tel:+554533068478">Ligar: (45) 3306-8478</a>
+<a href="https://www.instagram.com/academia_unifitness">Instagram: @academia_unifitness</a>
+<a href="https://www.facebook.com/search/top?q=Academia%20Unifitness">Facebook: Academia Unifitness</a>
+</div></div></div></section>
+
+<section class="final"><div class="wrap">
+<h2>Comece a treinar esta semana</h2>
+<a class="btn" href="https://wa.me/5545999960055">Falar com a academia</a>
+</div></section>
+
+<footer><div class="wrap"><div class="logo" role="img" aria-label="Uni Fitness"></div><span>R. Universitária, 1462 – Cascavel – PR<br>© 2026 Uni Fitness – Musculação e Ginástica</span></div></footer>
+
+<dialog id="lb"><img alt=""></dialog>
+<script>
+const d=document.getElementById('lb'),im=d.querySelector('img');
+document.querySelectorAll('.ph').forEach(b=>b.addEventListener('click',()=>{const s=b.querySelector('img');im.src=s.src;im.alt=s.alt;d.showModal()}));
+d.addEventListener('click',()=>d.close());
+</script>
+</body>
+</html>
